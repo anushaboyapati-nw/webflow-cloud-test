@@ -1,0 +1,17 @@
+{
+  "name": "test-page-b",
+  "private": true,
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start"
+  },
+  "dependencies": {
+    "@types/node": "^26.6.11",
+    "@types/react": "^19.3.3",
+    "next": "16.1.7",
+    "react": "^19.0.0",
+    "react-dom": "^19.0.0",
+    "typescript": "^5.9.3"
+  }
+}
