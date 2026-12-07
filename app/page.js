@@ -1,1 +1,1 @@
-export default function Page(){ return <h1>Home – one app</h1>; }
+export default function Page(){ return <h1>Page B – env 2 ✅</h1>; }
